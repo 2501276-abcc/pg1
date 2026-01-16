@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Source Code Pro', monospace;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;   
+}
+
+.container {
+    max-width: 600px;
+    width: 85%;
+    padding: 4% 2%;
+    text-align: center;
+    border: 2px solid #0f0;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 0 20px #0f0;
+}
+
+h1 {
+    font-size: 4vw;
+    margin-bottom: 1vh;
+    color: #0f0;
+    text-shadow: 0 0 5px #0f0;
+}
+
+
+button {
+    font-size: 3vw;
+    padding: 0.8vw 2vw;
+    margin: 1vh 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #0f0;
+    color: #000;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    box-shadow: 0 0 10px #0f0;
+}
+
+button:disabled {
+    background-color: #333;
+    color: #777;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+button:hover:not(:disabled) {
+    background-color: #0a0;
+    transform: scale(1.05);
+}
+
+.HabitArea {
+    margin-top: 2vh;
+    font-size: 3vw;
+    color: #f00;
+    text-shadow: 0 0 3px #f00;
+}
+
+.HabitArea h3 {
+    color: #0f0;
+    text-shadow: 0 0 5px #0f0;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+
+
+small{
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+}
+
+input {
+    width: 80%;
+    font-size: 3vw;
+    padding: 0.8vw;
+    background-color: #000;
+    color: #0f0;
+    border: 2px solid #0f0;
+    border-radius: 5px;
+    outline: none;
+    box-shadow: 0 0 10px #0f0;
+}
+
+li {
+    font-size: 3vw;
+    margin: 1vh 0;
+    padding: 0.5vh 0;
+    border-bottom: 1px solid #0f0;
+    display: flex;
+    justify-content: space-between;
+}
+
